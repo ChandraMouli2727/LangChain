@@ -30,4 +30,5 @@ build-backend = "uv_build"
 [tool.uv.workspace]
 members = [
     "MCP",
+    "RAG",
 ]
